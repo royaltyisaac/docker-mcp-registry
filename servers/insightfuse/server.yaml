@@ -1,0 +1,22 @@
+name: insightfuse
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - public-relations
+    - journalists
+    - remote
+about:
+  title: InsightFuse
+  description: Find journalists who cover your story, build a ranked media list, and draft each pitch. Drafts only, nothing is ever sent.
+  icon: https://insightfuse.com/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://insightfuse.com/mcp
+oauth:
+  - provider: insightfuse
+    secret: insightfuse.personal_access_token
+    env: INSIGHTFUSE_PERSONAL_ACCESS_TOKEN
